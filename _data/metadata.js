@@ -1,11 +1,11 @@
 export default {
-	title: "Eleventy Base Blog v9",
-	url: "https://example.com/",
+	title: "RadenLabs",
+	url: "https://radenlabs.app/",
 	language: "en",
-	description: "I am writing about my experiences as a naval navel-gazer.",
+	description: "Raden Labs",
 	author: {
-		name: "Your Name Here",
-		email: "youremailaddress@example.com",
-		url: "https://example.com/about-me/"
+		name: "Raden Labs",
+		email: "radenlabsapp@gmail.com",
+		url: "https://radenlabs.com/about/"
 	}
 }
