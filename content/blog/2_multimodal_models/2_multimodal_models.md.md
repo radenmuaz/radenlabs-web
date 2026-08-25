@@ -1,7 +1,11 @@
-# On Multimodal Models
 
-**Date:** 2026-08-25
-**Tags:** multimodal, representation-learning, world-models, VLA, AI
+---
+title: On Multimodal Models
+description: 
+date: 2026-08-25
+tags: multimodal, representation-learning, world-models, VLA, AI
+---
+# On Multimodal Models
 
 # What Should a Universal Multimodal Representation Look Like?
 
