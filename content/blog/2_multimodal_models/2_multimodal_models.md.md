@@ -1,4 +1,3 @@
-
 ---
 title: On Multimodal Models
 description: 
